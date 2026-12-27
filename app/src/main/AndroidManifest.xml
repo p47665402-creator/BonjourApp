@@ -3,13 +3,12 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
-        android:allowBackup="true"
         android:label="Bonjour"
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
-        android:supportsRtl="true">
+        android:allowBackup="true">
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.bonjour.app.MainActivity"
             android:exported="true">
 
             <intent-filter>
@@ -22,3 +21,4 @@
     </application>
 
 </manifest>
+
